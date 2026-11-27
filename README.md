@@ -55,18 +55,21 @@ Data lives in an in-memory database (H2) that is **rebuilt with demo data every 
 ## Prerequisites (about 15 minutes, do this before you start)
 
 1. **Java 21 (JDK).** Install [Eclipse Temurin 21](https://adoptium.net/temurin/releases/?version=21).
-   Check with `java -version`: it should say `21`.
+   Check with `java -version`: it should say `21` (newer also works).
    You do **not** need to install Maven: the repo includes a *Maven wrapper* (`mvnw` / `mvnw.cmd`)
    that downloads the right Maven version the first time. (If you know Python: Maven is roughly
    pip + a build tool, `pom.xml` is roughly `pyproject.toml`, and the wrapper is like a script that
    bootstraps the exact tool version for you.)
-2. **git.** Check with `git --version`.
-3. **An agentic coding tool** of your choice: Claude Code, Cursor, Copilot agent mode, Codex,
-   Gemini CLI, Aider... See **[TOOLS.md](TOOLS.md)** for setup notes and which features of each tool
-   map to the habits used in this assignment.
+2. **git** ([git-scm.com](https://git-scm.com/downloads)). Check with `git --version`.
+3. **An agentic coding tool** of your choice, free or paid: [Claude Code](https://code.claude.com/docs/en/overview),
+   [OpenAI Codex CLI](https://developers.openai.com/codex/cli), [Google Antigravity](https://antigravity.google),
+   or a free local model through [Ollama](https://docs.ollama.com/integrations/claude-code). Others (Cursor,
+   Copilot agent mode, Gemini CLI, Aider...) work too. See **[TOOLS.md](TOOLS.md)** for setup notes and which
+   features of each tool map to the habits used in this assignment.
 4. **curl.** Already on macOS, Linux and Windows 10+. On Windows, see the note under *Try the API*.
 5. Optional: a Markdown viewer that renders **Mermaid** diagrams (e.g. the VS Code extension
-   *Markdown Preview Mermaid Support*, or just view the file on GitHub).
+   [*Markdown Preview Mermaid Support*](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-mermaid),
+   or just view the file on GitHub).
 
 ## Quick start
 
