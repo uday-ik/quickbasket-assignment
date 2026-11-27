@@ -77,7 +77,8 @@ Then add a section **"Verified arrows"**: pick **three arrows** from your diagra
 give the **file:line** where that call or transition actually happens in the code, with the line
 quoted. At least one must come from the sequence diagram.
 
-Add anything else that helped you (a glossary, a Rosetta table, "gotchas"), but keep it short.
+Add anything else that helped you (a glossary, a Rosetta table, "gotchas"), but keep the whole file under
+**150 lines**. Tell your agent that limit up front: left alone, agents write three times as much.
 
 ## Part 3 · Case files (45 points, 7.5 per case)
 
@@ -92,6 +93,12 @@ Read the six cases in [`cases/`](cases/). For **each** case, write your answer i
 >
 > **Verdict**: one of **Intended** · **Bug** · **Doc or process gap**. (If you think two apply, pick
 > the main one and say why in a sentence.)
+>
+> - **Intended**: the code does what it was built to do. The docs may be vague about it, but they don't say
+>   anything false.
+> - **Bug**: the code does something nobody wants (it contradicts a rule the business clearly states).
+> - **Doc or process gap**: the code works as built, but a document states something **false**, or a process
+>   around the code is missing.
 >
 > **Recommended next step**: what should happen now, and who should do it (support, ops, product,
 > the dev team).

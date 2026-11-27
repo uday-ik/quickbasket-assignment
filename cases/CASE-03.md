@@ -17,6 +17,9 @@
 
 ---
 
+> **To reproduce it:** restart the app, then check within about 15 minutes of start-up. The situation
+> Sam ran into doesn't last longer than that, which is part of the story.
+
 **Dana's note:**
 > The store team swears they had 3 avocados on the shelf all afternoon. So is our stock count wrong,
 > or is something else going on? Also: is there anything we should change so this happens less?

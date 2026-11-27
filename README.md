@@ -129,6 +129,9 @@ curl -i -X POST http://localhost:8080/api/orders \
   -d '{"customerId": 1, "slotId": 3, "lines": [{"sku": "EGG-12", "quantity": 2}]}'
 ```
 
+If the checkout answers **409** with a message about the slot, that slot has closed (slots stop taking bookings
+a while before they start). Pick another `id` from `GET /api/slots`, or restart the app.
+
 **Windows notes**
 - In **PowerShell**, `curl` is an alias for a different command. Type **`curl.exe`** instead:
   `curl.exe http://localhost:8080/api/orders/QB-1001`
@@ -140,6 +143,9 @@ curl -i -X POST http://localhost:8080/api/orders \
   curl.exe -i -X POST http://localhost:8080/api/orders -H "Content-Type: application/json" --data-binary "@body.json"
   ```
 - The `\` line continuations above are for bash. In PowerShell, put the command on one line.
+- In Windows PowerShell 5.1, if you redirect the output of `.\mvnw.cmd test` (for example `> out.txt`), a harmless
+  warning from the test libraries can show up in red as `NativeCommandError`. Look for `BUILD SUCCESS`: that's
+  what counts.
 
 ---
 
