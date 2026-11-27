@@ -1,0 +1,12 @@
+spring:
+  main:
+    banner-mode: off
+
+logging:
+  level:
+    root: warn
+
+quickbasket:
+  inventory:
+    # Tests call ReservationSweeper.sweep() themselves; keep the background schedule out of the way.
+    sweep-interval: 24h

@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: quickbasket-orders
+  # In-memory database - wiped on every restart. Demo data is loaded by DemoDataLoader.
+  datasource:
+    url: jdbc:h2:mem:quickbasket;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.hibernate.SQL: warn
+  pattern:
+    # Every log line carries the X-Request-Id of the request that produced it (see RequestIdFilter).
+    level: "%5p [%X{requestId:-}]"
+
+# ---------------------------------------------------------------------------
+# QuickBasket business settings. Bound to QuickBasketProperties.
+# Ops can change these per environment without a code change.
+# ---------------------------------------------------------------------------
+quickbasket:
+  delivery:
+    fee-cents: 499                 # delivery fee in cents
+    free-threshold-cents: 3500     # delivery is free at or above this amount
+    slot-cutoff-minutes: 90        # a slot stops taking orders this long before it starts
+    zone: UTC                      # time zone used to interpret ?date= on /api/slots
+  inventory:
+    reservation-ttl: 15m           # how long checkout holds stock for an unpaid order
+    sweep-interval: 60s            # how often ReservationSweeper runs
+  payment:
+    max-attempts: 3                # gateway attempts per payment (first try + retries)
+  risk:
+    new-account-age: 7d            # accounts younger than this are "new"
+    review-threshold-cents: 15000  # new accounts paying more than this go to manual review
+  loyalty:
+    points-per-dollar: 1
