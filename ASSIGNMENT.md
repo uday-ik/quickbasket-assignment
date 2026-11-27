@@ -1,7 +1,8 @@
 # Week 1 assignment: understand a client codebase with an agent
 
 **Suggested time:** about 3–4 hours, in one or two sittings.
-**You'll hand in:** `ANSWERS.md` (filled in) and `docs/ONBOARDING.md` (new). See [README.md](README.md#what-to-submit).
+**Nothing to hand in.** This is self-study after the live session. Write your notes in `ANSWERS.md` (a template)
+and `docs/ONBOARDING.md`; they're for you.
 **Tools:** any agentic coding tool. See [TOOLS.md](TOOLS.md).
 
 You are QuickBasket's new Forward Deployed Engineer. Dana Ortiz (Operations Lead) needs answers to
@@ -32,7 +33,7 @@ Write every answer in [`ANSWERS.md`](ANSWERS.md). It has a slot for each questio
 
 ---
 
-## Part 1 · Orient (25 points)
+## Part 1 · Orient
 
 Answer each question in a few sentences or a short list. **Every claim about the code needs a
 pointer**: a file path, and a class or method name (line numbers are welcome). "The agent said so"
@@ -60,7 +61,7 @@ is not evidence; the file is.
 9. **Configuration.** Which behaviours can ops change **without a code change**? List each setting,
    its current value and what it controls. Where are they read in the code?
 
-## Part 2 · Map (20 points)
+## Part 2 · Map
 
 Create **`docs/ONBOARDING.md`**, a short doc that the next person to join could read in ten minutes.
 It must contain three **Mermaid** diagrams (in ```` ```mermaid ```` code blocks):
@@ -80,7 +81,7 @@ quoted. At least one must come from the sequence diagram.
 Add anything else that helped you (a glossary, a Rosetta table, "gotchas"), but keep the whole file under
 **150 lines**. Tell your agent that limit up front: left alone, agents write three times as much.
 
-## Part 3 · Case files (45 points, 7.5 per case)
+## Part 3 · Case files
 
 Read the six cases in [`cases/`](cases/). For **each** case, write your answer in this format:
 
@@ -107,13 +108,12 @@ Notes:
 - **The code is the source of truth for what the system does.** `docs/BUSINESS-RULES.md` is the
   source of truth for what the product manager *thinks* it does. When they disagree, say so, and say
   which one you think is right.
-- For a **Bug**, also describe the fix in a sentence or two (which line would change and to what)
-  and the **test** that would prove it (name it, and say what it would set up and assert). **Do not
-  implement the fix.**
+- For a **Bug**, explain what goes wrong, who it affects, and the exact line responsible. **Don't fix it**:
+  this assignment is about understanding the code, not changing it.
 - Cases may be connected. If one explains another, say so.
 - The app's demo data contains every order and customer named in the cases.
 
-## Part 4 · Reflect (10 points)
+## Part 4 · Reflect
 
 Short answers:
 
@@ -149,15 +149,16 @@ Short answers:
 
 ---
 
-## Grading summary
+## How to check yourself
 
-| Part | Points | What earns full credit |
-|---|---|---|
-| 1 · Orient | 25 | All nine questions answered correctly, each claim backed by a file/method pointer |
-| 2 · Map | 20 | Three correct, readable Mermaid diagrams using only real classes; three verified arrows with accurate file:line quotes |
-| 3 · Case files | 45 (7.5 each) | Correct verdict, correct code location, real evidence (test or curl output), a plain-language answer Dana can use, a sensible next step; for the bug, a precise fix and a test that would prove it |
-| 4 · Reflect | 10 | Honest, specific answers, including a concrete agent mistake and how you caught it |
-| **Total** | **100** | |
+There is nothing to hand in: this is self-study. You're done when you could walk a teammate through
+QuickBasket and each of the six cases without the agent open. A quick self-check:
 
-You lose points for changing application code, for claims with no pointer, and for classes or
-arrows that don't exist in the code.
+| Part | You've got it when... |
+|---|---|
+| 1 · Orient | You can answer all nine questions, and every claim points at a file and method |
+| 2 · Map | Your three diagrams use only real classes, and the three arrows you checked are really in the code |
+| 3 · Case files | Each case has an answer Dana could forward, the code behind it, real evidence (a test or an API call) and a verdict |
+| 4 · Reflect | You can name one thing the agent got wrong and how you caught it |
+
+Watch out for: changing application code, claims with no pointer, and classes or arrows that don't exist in the code.

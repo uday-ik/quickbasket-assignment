@@ -156,7 +156,7 @@ a while before they start). Pick another `id` from `GET /api/slots`, or restart 
 
 You **may** add files: your answers, the onboarding doc you'll write, scratch notes, and an
 instructions file for your agent (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`...) if your tool uses one.
-Before you submit, this should print nothing:
+When you're done, this should print nothing:
 
 ```bash
 git status --short src pom.xml
@@ -164,15 +164,15 @@ git status --short src pom.xml
 
 Tip: tell your agent the rule too. Agents like to "helpfully" fix things.
 
-## What to submit
+## When you're done
 
-1. **`ANSWERS.md`**, filled in (it's the template for every question in the assignment).
+There is nothing to submit: this is self-study after the live session. You're done when you have:
+
+1. **`ANSWERS.md`** filled in (it's the template for every question in the assignment).
 2. **`docs/ONBOARDING.md`**, the onboarding doc with three diagrams that you create in Part 2.
 3. Nothing changed under `src/`.
 
-Push to your own fork or branch, or zip the repo, whichever your instructor asks for.
-
-The full brief, the answer format and the grading are in **[ASSIGNMENT.md](ASSIGNMENT.md)**.
+The full brief, the answer format and a self-check are in **[ASSIGNMENT.md](ASSIGNMENT.md)**.
 
 ## How this connects to the live session
 

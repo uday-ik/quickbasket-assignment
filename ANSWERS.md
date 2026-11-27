@@ -2,9 +2,9 @@
 
 **Name:**
 **Tool(s) used:**
-**Date submitted:**
+**Date:**
 
-> Fill in every slot below. Keep the headings as they are so your reviewer can find things.
+> Fill in every slot below. Keep the headings as they are so you (or a classmate) can find things.
 > Every claim about the code needs a pointer (file path + class/method, line numbers welcome).
 
 ---
@@ -100,7 +100,7 @@ Why the team might have chosen these:
 - [ ] I created `docs/ONBOARDING.md` with the three Mermaid diagrams.
 - [ ] It has a "Verified arrows" section with three arrows and file:line quotes.
 
-Anything you want the reviewer to know about your diagrams:
+Anything worth noting about your diagrams:
 
 ---
 
@@ -197,9 +197,7 @@ Anything you want the reviewer to know about your diagrams:
 
 **Recommended next step:**
 
-**If this is a bug, the fix (do not implement it):**
-
-**The test that would prove the fix:**
+**If this is a bug: what goes wrong, who it affects, and the exact line responsible (don't fix it):**
 
 ---
 
